@@ -4,20 +4,20 @@
         users{
             1:{
                 id:1,
-                email: johndoe@gmail.com,
-                first_name: john,
-                last_name: doe,
-                session_token: asfby121bjkbd3
-                created_at: 1/1/2019 5pm
+                email: "johndoe@gmail.com",
+                first_name: "john",
+                last_name: "doe",
+                session_token: "asfby121bjkbd3",
+                created_at: 1/1/2019 5pm,
                 updated_at: 2/2/2019 6pm
             }
             2:{
                 id:1,
-                email: someone@gmail.com,
-                first_name: some,
-                last_name: one,
-                session_token: dkfjhdgao313ohkj
-                created_at: 1/2/2019 5pm
+                email: "someone@gmail.com",
+                first_name: "some",
+                last_name: "one",
+                session_token: "dkfjhdgao313ohkj",
+                created_at: 1/2/2019 5pm,
                 updated_at: 2/3/2019 6pm
             }
         }
