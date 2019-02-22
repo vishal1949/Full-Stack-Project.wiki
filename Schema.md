@@ -44,14 +44,14 @@
 
 `bookings_table`
 
-| id            | integer   | not null, primary key |
-|---------------|-----------|-----------------------|
-| `listing_id`    | integer   | not null, foreign key |
-| `renter_id`     | integer   | not null, foreign key |
-| `trip_start`    | datetime  | not null              |
-| `trip_end`      | datetime  | not null              |
-| `num_of_guests` | integer   | not null              |
-| `create_at`     | datetime  | not null              |
+| id              | integer   | not null, primary key |
+|-----------------|-----------|-----------------------|
+|  `listing_id`   | integer   | not null, foreign key |
+|  `renter_id`    | integer   | not null, foreign key |
+|  `trip_start`   | datetime  | not null              |
+|  `trip_end`     | datetime  | not null              |
+|  `num_of_guests`| integer   | not null              |
+|  `create_at`    | datetime  | not null              |
 
 
 `reviews_table`
