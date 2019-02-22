@@ -1,4 +1,4 @@
-**`users_table`**
+# **`users_table`**
 
 |    Column Name    | Data Type |              Details              |
 |:-----------------:|:---------:|:---------------------------------:|
@@ -12,7 +12,7 @@
 |    `update_at`    | datetime  |              not null             |
 
 
-**`listings_table` **
+# **`listings_table`**
 
 |   Column Name   | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
@@ -40,7 +40,7 @@
 | `created_at`    | datetime  | not null                       |
 
 
-**`bookings_table`**
+# **`bookings_table`**
 
 |   Column Name   | Data Type | Details               |
 |-----------------|-----------|-----------------------|
@@ -52,7 +52,7 @@
 |  `num_of_guests`| integer   | not null              |
 |  `create_at`    | datetime  | not null              |
 
-**`photos_table`**
+# **`photos_table`**
 
 |  Column Name  | Data Type |  Details                |
 |---------------|-----------|-------------------------|
@@ -64,7 +64,7 @@
 | `updated_at`  | datetime  | not null                |
  
 
-**`reviews_table`**
+# **`reviews_table`**
 
 |  Column Name  | Data Type | Details               |
 |---------------|-----------|-----------------------|
