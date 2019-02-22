@@ -9,7 +9,8 @@
 | `password_digest` |  string   |              not null             |
 |  `session_token`  |  string   |    not null, unique and indexed   |
 |    `created_at`   |  datetime |              not null             |
-|    `update_at`    | datetime  |              not null             |
+|    `update_at`    |  datetime |              not null             |
+
 
 
 # **`listings_table`**
@@ -23,7 +24,10 @@
 | `city`          | string    | not null, indexed              |
 | `state`         | string    | not null                       |
 | `zip`           | integer   | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 
+has one set of `amenities`
 
 # **`amenities_table`**
 
