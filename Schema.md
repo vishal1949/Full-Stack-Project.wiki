@@ -23,6 +23,14 @@
 | `city`          | string    | not null, indexed              |
 | `state`         | string    | not null                       |
 | `zip`           | integer   | not null                       |
+
+
+# **`amenities_table`**
+
+|   Column Name   | Data Type | Details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `listing_id`    | integer   | not null, primary key          |
 | `num_rooms`     | integer   | not null                       |
 | `num_bathrooms` | integer   | not null                       |
 | `available`     | boolean   | not null                       |
@@ -38,7 +46,7 @@
 | `ac`            | boolean   | not null                       |
 | `kitchen`       | boolean   | not null                       |
 | `created_at`    | datetime  | not null                       |
-
+| `updated_at`    | datetime  | not null                       |
 
 # **`bookings_table`**
 
