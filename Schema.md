@@ -1,6 +1,6 @@
-`users_table`
+**`users_table`**
 
-|    Column Name    | Data Type |              Details     ****         |
+|    Column Name    | Data Type |              Details              |
 |:-----------------:|:---------:|:---------------------------------:|
 |        `id`       |  integer  |       not null, primary key       |
 |      `email`      |   string  | not null, primary key and indexed |
@@ -12,7 +12,7 @@
 |    `update_at`    | datetime  |              not null             |
 
 
-`listings_table` 
+**`listings_table` **
 
 |   Column Name   | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
@@ -40,10 +40,11 @@
 | `created_at`    | datetime  | not null                       |
 
 
-`bookings_table`
+**`bookings_table`**
 
-| id              | integer   | not null, primary key |
+|   Column Name   | Data Type | Details               |
 |-----------------|-----------|-----------------------|
+|  `id`           | integer   | not null, primary key |
 |  `listing_id`   | integer   | not null, foreign key |
 |  `renter_id`    | integer   | not null, foreign key |
 |  `trip_start`   | datetime  | not null              |
@@ -51,8 +52,19 @@
 |  `num_of_guests`| integer   | not null              |
 |  `create_at`    | datetime  | not null              |
 
+**`photos_table`**
 
-`reviews_table`
+|  Column Name  | Data Type |  Details                |
+|---------------|-----------|-------------------------|
+| `id`          | integer   | not null indexed unique |
+| `listings_id` | integer   | not null indexed        |
+| `image_url`   | string    | not null                |
+| `title`       | string    | not null                |
+| `created_at`  | datetime  | not null                |
+| `updated_at`  | datetime  | not null                |
+ 
+
+**`reviews_table`**
 
 |  Column Name  | Data Type | Details               |
 |---------------|-----------|-----------------------|
