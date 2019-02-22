@@ -1,8 +1,6 @@
-```.js
-
 `users_table`
 
-|    **Column Name**    | **Data Type** |             ** Details **             |
+|    Column Name    | Data Type |              Details     ****         |
 |:-----------------:|:---------:|:---------------------------------:|
 |        `id`       |  integer  |       not null, primary key       |
 |      `email`      |   string  | not null, primary key and indexed |
@@ -66,4 +64,4 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-```
+
