@@ -2,6 +2,8 @@
 * `GET /` `StaticPagesController#root`
 
 ## API Endpoints
+
+***
 ### `users` 
 * `POST /api/users` - signs up a user
 
@@ -25,4 +27,4 @@
 * `POST /api/listings/:listingId/reviews` - post a review on a listing
 
 ### `photos`
-* `POST` /api/spot/:listingId/photos` - post a photo on a listing
+* `POST /api/spot/:listingId/photos` - post a photo on a listing
