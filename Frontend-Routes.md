@@ -1,1 +1,3 @@
-PUT STUFF HERE, YAAAYYY :D 
+Frontend Routes and Components
+* `Root`
+  * `App`
