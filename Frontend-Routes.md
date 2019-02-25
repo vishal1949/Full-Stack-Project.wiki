@@ -9,26 +9,26 @@ Routes that are rendered between `NavBar` and `Footer`
 * `/`
   * `Splash`
 * `/login`
-  *`SessionForm`
+  * `SessionForm`
 * `/signup`
-  *`SessionForm`
+  * `SessionForm`
 * `/listings`
-  *`listingIndex`
-    *`listingIndexItem`
-    *`Map`
+  * `listingIndex`
+    * `listingIndexItem`
+    * `Map`
 * `/listings/new`
-  *`ListingForm`
+  * `ListingForm`
 * `/listings/:listingId`
-  *`ListingShow`
-  *`Booking`
-  *`Map`
-  *`Reviews`
-    *`ReviewItem`
-  *`Photos`
-    *`PhotoItem`
+  * `ListingShow`
+  * `Booking`
+  * `Map`
+  * `Reviews`
+    * `ReviewItem`
+  * `Photos`
+    * `PhotoItem`
 * `listings/:listingId/edit`
-  *`ListingForm`
+  * `ListingForm`
 * `/bookings`
-  *`BookingIndex`
-    *`BookingIndexItem`
-    *`BookingForm`
+  * `BookingIndex`
+    * `BookingIndexItem`
+    * `BookingForm`
