@@ -34,7 +34,7 @@
 |   Column Name   | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
-| `listing_id`    | integer   | not null, primary key          |
+| `listing_id`    | integer   | not null, foreign key          |
 | `num_rooms`     | integer   | not null                       |
 | `num_bathrooms` | integer   | not null                       |
 | `available`     | boolean   | not null                       |
