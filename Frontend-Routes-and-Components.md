@@ -26,7 +26,7 @@ Routes that are rendered between `NavBar` and `Footer`
     * `ReviewItem`
   * `Photos`
     * `PhotoItem`
-* `listings/:listingId/edit`
+* `/listings/:listingId/edit`
   * `ListingForm`
 * `/bookings`
   * `BookingIndex`
