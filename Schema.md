@@ -66,7 +66,7 @@
 |  `num_of_guests`| integer   | not null              |
 |  `create_at`    | datetime  | not null              |
 
-* `renter_id` refers to the user(`user_id) that is booking the listing referred to as `listing_id`
+* `renter_id` refers to the user(`user_id`) that is booking the listing referred to as `listing_id`
 
 # **`photos_table`**
 
