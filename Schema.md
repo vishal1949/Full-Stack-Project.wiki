@@ -1,15 +1,15 @@
 # **`users_table`**
 
-|    Column Name    | Data Type |              Details              |
-|:-----------------:|:---------:|:---------------------------------:|
-|        `id`       |  integer  |       not null, primary key       |
-|      `email`      |   string  | not null, primary key and indexed |
-|    `first_name`   |   string  |              not null             |
-|    `last_name`    |  string   |              not null             |
-| `password_digest` |  string   |              not null             |
-|  `session_token`  |  string   |    not null, unique and indexed   |
-|    `created_at`   |  datetime |              not null             |
-|    `update_at`    |  datetime |              not null             |
+|    Column Name    | Data Type |                 Details                  |
+|:-----------------:|:---------:|:----------------------------------------:|
+|        `id`       |  integer  |       not null, primary key              |
+|      `email`      |   string  | not null, primary key unique and indexed |
+|    `first_name`   |   string  |              not null                    |
+|    `last_name`    |  string   |              not null                    |
+| `password_digest` |  string   |              not null                    |
+|  `session_token`  |  string   |    not null, unique and indexed          |
+|    `created_at`   |  datetime |              not null                    |
+|    `update_at`    |  datetime |              not null                    |
 
 
 
@@ -27,7 +27,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-has one set of `amenities`
+
 
 # **`amenities_table`**
 
