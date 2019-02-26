@@ -27,7 +27,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-
+* `owner_id` refers to the user(`user_id`) that created that listing
 
 # **`amenities_table`**
 
@@ -52,6 +52,8 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
+* `listing_id` refers to the listing `id` in the `listings_table` 
+
 # **`bookings_table`**
 
 |   Column Name   | Data Type | Details               |
@@ -64,6 +66,8 @@
 |  `num_of_guests`| integer   | not null              |
 |  `create_at`    | datetime  | not null              |
 
+* `renter_id` refers to the user(`user_id) that is booking the listing referred to as `listing_id`
+
 # **`photos_table`**
 
 |  Column Name  | Data Type |  Details                |
@@ -74,7 +78,8 @@
 | `title`       | string    | not null                |
 | `created_at`  | datetime  | not null                |
 | `updated_at`  | datetime  | not null                |
- 
+
+* `listing_id` refers to the `id` from the listing table and links photos to the appropriate listing
 
 # **`reviews_table`**
 
@@ -88,4 +93,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
+* `listing_id` refers to the `listing_table` `id`
+* `user_id` refers to the user(`user_table`) leaving a review on the listing
 
