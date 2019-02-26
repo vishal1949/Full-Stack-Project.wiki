@@ -1,3 +1,5 @@
+StayBnb is a clone of Airbnb that allows a user to sign up, create listings, make bookings, and leave reviews on visited listings.
+
 ##  1. Hosting on Heroku (1 Day)
 ##  2. User Authentication (2 days)
 * Users can sign up, sign in, log out
