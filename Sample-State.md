@@ -93,7 +93,7 @@
                 startDate: 6/6/2019
                 endDate: 6/7/2019
                 numGuests: 3
-                createdAt:
+                createdAt: 2/3/2019 7pm
             },
             2:{
                 listingId: 1,
@@ -101,7 +101,7 @@
                 startDate: 8/6/2019
                 endDate: 8/7/2019
                 numGuests: 4
-                createdAt:
+                createdAt: 2/3/2019 8pm
             }
         },
         reviews{
