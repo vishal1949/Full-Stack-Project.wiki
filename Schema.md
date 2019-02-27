@@ -63,8 +63,8 @@
 |  `renter_id`    | integer   | not null, foreign key |
 |  `trip_start`   | date  | not null              |
 |  `trip_end`     | date  | not null              |
-|  `num_of_guests`| integer   | not null              |
-|  `create_at`    | datetime  | not null              |
+|  `num_guests`| integer   | not null              |
+|  `created_at`    | datetime  | not null              |
 
 * `renter_id` refers to the user(`user_id`) that is booking the listing referred to as `listing_id`
 
