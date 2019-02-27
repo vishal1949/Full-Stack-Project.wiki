@@ -16,7 +16,7 @@
 ### `listings`
 * `GET /api/listings` - shows all the listings
 * `GET /api/listings/:listingId` - show a single listing
-* `POST /api/listings/:listingId` - create a new listing
+* `POST /api/listings` - create a new listing
 * `PATCH /api/listings/:listingId` - update a listing
 * `DELETE /api/listings/:listingId` - delete a listing
 
@@ -31,4 +31,4 @@
 * `PATCH /api/reviews/:reviewId` - edit/update a review
 
 ### `photos`
-* `POST /api/spot/:listingId/photos` - post a photo on a listing
+* `POST /api/listings/:listingId/photos` - post a photo on a listing
