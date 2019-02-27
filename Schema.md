@@ -52,7 +52,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* `listing_id` refers to the listing `id` in the `listings_table` 
+* `listing_id` refers to the listing `id` in the `listings` 
 
 # **`bookings`**
 
