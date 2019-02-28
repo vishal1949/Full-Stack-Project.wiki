@@ -7,9 +7,6 @@
                 email: "johndoe@gmail.com",
                 firstName: "john",
                 lastName: "doe",
-                sessionToken: "asfby121bjkbd3",
-                createdAt: "1/1/2019 5pm",
-                updatedAt: "2/2/2019 6pm"
             },
             2:{
                 id:1,
@@ -17,8 +14,6 @@
                 firstName: "some",
                 lastName: "one",
                 sessionToken: "dkfjhdgao313ohkj",
-                createdAt: "1/2/2019 5pm",
-                updatedAt: "2/3/2019 6pm"
             }
         },
         listings{
@@ -43,7 +38,6 @@
                 wifi: true,
                 ac: true,
                 kitchen: true,
-                createdAt: "1/2/2019 5pm"
             },
             2:{
                 ownerId: 1,
@@ -66,7 +60,6 @@
                 wifi: true,
                 ac: true,
                 kitchen: true,
-                createdAt: "1/3/2019 5pm"
             }
         },
         photos{
@@ -75,16 +68,12 @@
                 listingId: 2,
                 imageUrl: 'something.com',
                 title: "First Pic",
-                createdAt: "1/3/2019 5pm,"
-                updatedAt: "2/3/2019 6pm"
             },
            2:{
                 id: 2
                 listingId: 2,
                 imageUrl: 'somethingelse.com',
                 title: "Second Pic",
-                createdAt: "1/4/2019 5pm",
-                updatedAt: "2/4/2019 6pm"
             },
        bookings{
             1:{
