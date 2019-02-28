@@ -8,7 +8,7 @@
 ***
 ### `users` 
 * `POST /api/users` - signs up a user
-* `GET /api/users/:userId` - shows the current user
+* `GET /api/users/:user_id` - shows the current user
 
 ### `sessions`
 * `POST /api/session` - for logging in a user
@@ -16,14 +16,14 @@
 
 ### `listings`
 * `GET /api/listings` - shows all the listings
-* `GET /api/listings/:listingId` - show a single listing
+* `GET /api/listings/:listing_id` - show a single listing
 * `POST /api/listings` - create a new listing
-* `PATCH /api/listings/:listingId` - update a listing
-* `DELETE /api/listings/:listingId` - delete a listing
+* `PATCH /api/listings/:listing_id` - update a listing
+* `DELETE /api/listings/:listing_id` - delete a listing
 
 ### `bookings`
 * `GET /api/bookings` - get all the bookings for the current user
-* `POST /api/listings/:listingId/bookings` - create a booking on a listing
+* `POST /api/listings/:listing_id/bookings` - create a booking on a listing
 * `PATCH /api/bookings/:bookingId` - edit/update a booking
 * `DELETE /api/bookings/:bookingId` - delete a booking
 
