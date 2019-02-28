@@ -8,6 +8,7 @@
 ***
 ### `users` 
 * `POST /api/users` - signs up a user
+* `GET /api/users/:userId` - shows the current user
 
 ### `sessions`
 * `POST /api/session` - for logging in a user
