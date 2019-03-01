@@ -17,8 +17,6 @@
 ### `listings`
 * `GET /api/listings/:listing_id` - show a single listing
 * `POST /api/listings` - create a new listing
-* `PATCH /api/listings/:listing_id` - update a listing
-* `DELETE /api/listings/:listing_id` - delete a listing
 
 ### `bookings`
 * `GET /api/bookings` - get all the bookings for the current user
