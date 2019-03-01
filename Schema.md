@@ -24,17 +24,6 @@
 | `city`          | string    | not null, indexed              |
 | `state`         | string    | not null                       |
 | `zip`           | integer   | not null                       |
-| `created_at`    | datetime  | not null                       |
-| `updated_at`    | datetime  | not null                       |
-
-* `owner_id` refers to the user(`user_id`) that created that listing
-
-# **`amenities`**
-
-|   Column Name   | Data Type | Details                        |
-|-----------------|-----------|--------------------------------|
-| `id`            | integer   | not null, primary key          |
-| `listing_id`    | integer   | not null, foreign key          |
 | `num_rooms`     | integer   | not null                       |
 | `num_bathrooms` | integer   | not null                       |
 | `available`     | boolean   | not null                       |
@@ -52,7 +41,7 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* `listing_id` refers to the listing `id` in the `listings` 
+* `owner_id` refers to the user(`user_id`) that created that listing
 
 # **`bookings`**
 
