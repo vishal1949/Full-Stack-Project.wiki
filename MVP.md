@@ -8,9 +8,9 @@ StayBnb is a clone of Airbnb that allows a user to sign up, create listings, mak
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ##  3. Listings - CRUD (2 days)
-* Logged in users can create and edit listings, add photos, location, details, and descriptions
+* Logged in users can create and see their listings, add photos, location, details, and descriptions
 * Users can see listings even if not logged in
-* Using create, update to make changes
+* Using create, and show
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
