@@ -15,7 +15,6 @@
 * `DELETE /api/session` - for logging out a user
 
 ### `listings`
-* `GET /api/listings` - shows all the listings
 * `GET /api/listings/:listing_id` - show a single listing
 * `POST /api/listings` - create a new listing
 * `PATCH /api/listings/:listing_id` - update a listing
