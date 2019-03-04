@@ -20,7 +20,7 @@
 
 ### `bookings`
 * `GET /api/bookings` - get all the bookings for the current user
-* `POST /api/listings/:listing_id/bookings` - create a booking on a listing
+* `POST /api/bookings` - create a booking on a listing
 * `PATCH /api/bookings/:booking_id` - edit/update a booking
 * `DELETE /api/bookings/:booking_id` - delete a booking
 
