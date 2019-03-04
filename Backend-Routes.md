@@ -20,13 +20,13 @@
 
 ### `bookings`
 * `GET /api/bookings` - get all the bookings for the current user
-* `POST /api/bookings` - create a booking on a listing
-* `PATCH /api/bookings/:booking_id` - edit/update a booking
+* `POST /api/listings/:listing_id/bookings` - create a booking on a listing
+* `PATCH /api/users/bookings/:booking_id` - edit/update a booking
 * `DELETE /api/bookings/:booking_id` - delete a booking
 
 ### `reviews`
 * `POST /api/listings/:listing_id/reviews` - post a review on a listing
-* `PATCH /api/reviews/:review_id` - edit/update a review
+* `PATCH /api/listings/:listing_id/reviews/:review_id` - edit/update a review
 
 ### `photos`
 * `POST /api/listings/:listing_id/photos` - post a photo on a listing
